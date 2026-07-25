@@ -1,4 +1,4 @@
-{% set version = "2.10.0" %}
+{% set version = "2.10.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/loo_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/loo/loo_{{ version }}.tar.gz
-  sha256: d17c8c45905e2b935398156a5ebb610e11549b2c81cf184fbf2e8041b6d89bcb
+  sha256: a4c7759ec0923f775fd7b5e4cf8341e7f7c3520d6b68d2d5b3af0aafc465b432
 
 build:
   number: 0
